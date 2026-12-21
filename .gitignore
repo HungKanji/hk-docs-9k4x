@@ -1,0 +1,5 @@
+src/
+.vault-secret.json
+build_vault.py
+__pycache__/
+*.pyc
